@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Training data and generated outputs
+data/
+runs/
+outputs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Local/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
