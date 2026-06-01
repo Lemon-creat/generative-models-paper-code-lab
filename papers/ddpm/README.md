@@ -26,7 +26,7 @@ alignment/
 4. Run the smoke test.
 5. Train a short MNIST run.
 6. Compare with `alignment/paper_to_code.md`.
-7. Build the `project/` version later.
+7. Run the `project/` version smoke test.
 
 ## Minimal Run
 
@@ -48,3 +48,10 @@ GPU training:
 python papers\ddpm\handwrite\minimal_ddpm_mnist.py --epochs 10 --noise-steps 200 --batch-size 128 --run-name mnist_10ep
 ```
 
+## Project Version
+
+```powershell
+cd papers\ddpm\project
+python tests\smoke_test.py --cpu
+python train.py --config configs\mnist.json --cpu --max-batches 10 --run-name debug_cpu
+```
