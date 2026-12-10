@@ -1,3 +1,5 @@
+> **2026-12-10 — Thesis workspace consolidation.** Thesis-related work now uses [Lemon-creat/bishe](https://github.com/Lemon-creat/bishe), branch `main` (private; authorized access required). A complete snapshot of these 26 files is maintained under `learning/generative-models/` there, with source commit and file hashes recorded. This public repository retains its existing learning materials and history. For thesis continuation, use the consolidated workspace; the original tutorial follows below.
+
 # Generative Models Paper-to-Code Lab
 
 This is a personal paper-to-code learning repository for generative models.
